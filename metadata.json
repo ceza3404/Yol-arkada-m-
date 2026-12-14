@@ -1,0 +1,6 @@
+{
+  "name": "Yol Müziği",
+  "description": "Yerel müzik, canlı internet radyosu, Spotify kısayolu ve Android Auto desteği sunan sade yol müziği uygulaması.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
